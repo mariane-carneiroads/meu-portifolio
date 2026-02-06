@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer utilities {
+
+  /* Scrollbar override */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: theme('colors.slate.900');
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: theme('colors.slate.700');
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: theme('colors.slate.600');
+  }
+}
+
+body {
+  background-color: theme('colors.slate.900');
+  color: theme('colors.slate.100');
+}
